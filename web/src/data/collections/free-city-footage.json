@@ -6,7 +6,7 @@
       "city"
     ]
   },
-  "updatedAt": "2026-11-25T15:03:04.124Z",
+  "updatedAt": "2026-11-29T13:50:44.798Z",
   "clips": [
     {
       "id": "internetarchive:CityTheP1939",
@@ -451,32 +451,6 @@
       "year": 2019
     },
     {
-      "id": "wikimediacommons:Bicycle_lane_on_a_snowy_street_in_Quebec_City_01.webm",
-      "provider": "wikimediacommons",
-      "title": "Bicycle lane on a snowy street in Quebec City 01",
-      "category": "city",
-      "url": "https://commons.wikimedia.org/wiki/File:Bicycle_lane_on_a_snowy_street_in_Quebec_City_01.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bicycle_lane_on_a_snowy_street_in_Quebec_City_01.webm/960px-Bicycle_lane_on_a_snowy_street_in_Quebec_City_01.webm.jpg",
-      "author": "Own work",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1920,
-      "height": 1440,
-      "durationSec": 625.88,
-      "year": 2020
-    },
-    {
       "id": "wikimediacommons:ESE_view_from_Buffalo_City_Hall_NY_2025-09-08_19-51-27_1.webm",
       "provider": "wikimediacommons",
       "title": "ESE view from Buffalo City Hall NY 2025-09-08 19-51-27 1",
@@ -501,6 +475,35 @@
       "height": 3840,
       "durationSec": 11.1,
       "year": 2025
+    },
+    {
+      "id": "wikimediacommons:City_Girl_(1930).webm",
+      "provider": "wikimediacommons",
+      "title": "City Girl (1930)",
+      "category": "city",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Girl_(1930).webm",
+      "downloadable": true,
+      "styles": [
+        "black-white"
+      ],
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/City_Girl_%281930%29.webm/960px-City_Girl_%281930%29.webm.jpg",
+      "author": "F. W. Murnau",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1286,
+      "height": 1080,
+      "durationSec": 5298.46,
+      "year": 1930
     }
   ]
 }

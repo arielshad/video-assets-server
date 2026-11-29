@@ -6,30 +6,8 @@
       "archive.newsreel"
     ]
   },
-  "updatedAt": "2026-11-25T15:04:17.512Z",
+  "updatedAt": "2026-11-29T13:51:39.502Z",
   "clips": [
-    {
-      "id": "internetarchive:tmp_05001",
-      "provider": "internetarchive",
-      "title": "Universal-International Newsreel",
-      "category": "archive.newsreel",
-      "url": "https://archive.org/details/tmp_05001",
-      "downloadable": true,
-      "styles": [
-        "black-white"
-      ],
-      "posterUrl": "https://archive.org/services/img/tmp_05001",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false,
-        "editorial": true
-      },
-      "free": true,
-      "year": 1964
-    },
     {
       "id": "internetarchive:KnifeThr1950",
       "provider": "internetarchive",
@@ -717,6 +695,30 @@
       "height": 360,
       "durationSec": 338.18,
       "year": 2014
+    },
+    {
+      "id": "internetarchive:KingsMou1950",
+      "provider": "internetarchive",
+      "title": "Kings Mountain Airplane Crash",
+      "category": "archive.newsreel",
+      "url": "https://archive.org/details/KingsMou1950",
+      "downloadable": true,
+      "styles": [
+        "black-white"
+      ],
+      "posterUrl": "https://archive.org/services/img/KingsMou1950",
+      "author": "Universal-International Newsreel",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false,
+        "editorial": true
+      },
+      "free": true,
+      "durationSec": 33,
+      "year": 1950
     }
   ]
 }
