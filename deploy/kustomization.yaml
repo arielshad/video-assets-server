@@ -17,4 +17,4 @@ resources:
 images:
   - name: ghcr.io/arielshad/video-assets-server
     # Replaced by CI with the first image built from main.
-    newTag: sha-d42a6c17ec33b9ebc188af69cd9a67afad6af01d
+    newTag: sha-5be9104f9c39f6eb7cbf993c56b7a8cb6d90184b
