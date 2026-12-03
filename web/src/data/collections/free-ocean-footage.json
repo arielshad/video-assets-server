@@ -6,38 +6,8 @@
       "nature.ocean"
     ]
   },
-  "updatedAt": "2026-11-25T15:03:36.551Z",
+  "updatedAt": "2026-12-03T04:25:35.915Z",
   "clips": [
-    {
-      "id": "nasasvs:5687",
-      "provider": "nasasvs",
-      "title": "El Niño 2026: Ocean Apparent Visible Wavelength (2025 vs. 2026) – Updated Daily",
-      "category": "nature.ocean",
-      "url": "https://svs.gsfc.nasa.gov/5687/",
-      "downloadable": true,
-      "styles": [
-        "visualization"
-      ],
-      "posterUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005687/elnino_avw_2025_2026_daily_1900x800.jpg",
-      "previewUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005687/elnino_avw_2025_2026_daily_1900x800.mp4",
-      "previewType": "video/mp4",
-      "author": "NASA's Scientific Visualization Studio (Kel Elkins)",
-      "license": {
-        "id": "LicenseRef-NASA-Media",
-        "name": "NASA media (public domain in the US)",
-        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp4"
-      ],
-      "orientation": "landscape",
-      "width": 1800,
-      "height": 900,
-      "year": 2026
-    },
     {
       "id": "nasa:GSFC_20111012_BF_m10849_Bottom_Ocean",
       "provider": "nasa",
@@ -227,36 +197,6 @@
       "free": true,
       "durationSec": 726,
       "year": 1946
-    },
-    {
-      "id": "nasasvs:5688",
-      "provider": "nasasvs",
-      "title": "El Niño 2026: Sea Surface Temperature Anomaly (2025 vs. 2026) – Updated Daily",
-      "category": "nature.ocean",
-      "url": "https://svs.gsfc.nasa.gov/5688/",
-      "downloadable": true,
-      "styles": [
-        "visualization"
-      ],
-      "posterUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005688/elnino_eic_ssta_globes_wLegend_1670x835_latest.jpg",
-      "previewUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005688/elnino_eic_ssta_globes_wLegend_3340x1670_latest.mp4",
-      "previewType": "video/mp4",
-      "author": "NASA's Scientific Visualization Studio (Kel Elkins)",
-      "license": {
-        "id": "LicenseRef-NASA-Media",
-        "name": "NASA media (public domain in the US)",
-        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp4"
-      ],
-      "orientation": "landscape",
-      "width": 3340,
-      "height": 1670,
-      "year": 2026
     },
     {
       "id": "internetarchive:TheIncrediblePetrifiedWorld",
@@ -857,36 +797,6 @@
       "height": 1080,
       "durationSec": 18.28,
       "year": 2020
-    },
-    {
-      "id": "nasasvs:5690",
-      "provider": "nasasvs",
-      "title": "Global Ocean Color from PACE: Apparent Visible Wavelength (AVW) – Updated Daily",
-      "category": "nature.ocean",
-      "url": "https://svs.gsfc.nasa.gov/5690/",
-      "downloadable": true,
-      "styles": [
-        "visualization"
-      ],
-      "posterUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005690/avw_most_recent_preview.jpg",
-      "previewUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005690/avw_2048x1024_2x1_30p.mp4",
-      "previewType": "video/mp4",
-      "author": "NASA's Scientific Visualization Studio",
-      "license": {
-        "id": "LicenseRef-NASA-Media",
-        "name": "NASA media (public domain in the US)",
-        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "mp4"
-      ],
-      "orientation": "landscape",
-      "width": 4096,
-      "height": 2048,
-      "year": 2026
     }
   ]
 }

@@ -6,7 +6,7 @@
       "city"
     ]
   },
-  "updatedAt": "2026-11-29T13:50:44.798Z",
+  "updatedAt": "2026-12-03T04:24:46.015Z",
   "clips": [
     {
       "id": "internetarchive:CityTheP1939",
@@ -143,7 +143,7 @@
       "url": "https://commons.wikimedia.org/wiki/File:Snowstorm_in_Quebec_City.webm",
       "downloadable": true,
       "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Snowstorm_in_Quebec_City.webm/500px-Snowstorm_in_Quebec_City.webm.jpg",
-      "author": "Wilfredor",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
       "license": {
         "id": "CC0-1.0",
         "name": "CC0 1.0",
@@ -504,6 +504,29 @@
       "height": 1080,
       "durationSec": 5298.46,
       "year": 1930
+    },
+    {
+      "id": "internetarchive:inspector-gadget-go-go-gadget-series",
+      "provider": "internetarchive",
+      "title": "Inspector Gadget: The Complete Seasons 1 & 2 (1983-86)",
+      "category": "city",
+      "url": "https://archive.org/details/inspector-gadget-go-go-gadget-series",
+      "downloadable": true,
+      "styles": [
+        "animation"
+      ],
+      "posterUrl": "https://archive.org/services/img/inspector-gadget-go-go-gadget-series",
+      "author": "DiC Entertainment and Lexington Broadcast Services Company",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "check-terms",
+        "attributionRequired": false,
+        "editorial": true
+      },
+      "free": true,
+      "year": 1983
     }
   ]
 }
