@@ -6,7 +6,7 @@
       "portrait"
     ]
   },
-  "updatedAt": "2026-12-05T13:53:52.744Z",
+  "updatedAt": "2026-12-06T14:01:00.334Z",
   "clips": [
     {
       "id": "nasa:NASA TV Is Now- NASA+",
@@ -672,6 +672,84 @@
         "mp4"
       ],
       "year": 2026
+    },
+    {
+      "id": "wikimediacommons:Urmia_lake_drought.webm",
+      "provider": "wikimediacommons",
+      "title": "Urmia lake drought",
+      "category": "nature.water",
+      "url": "https://commons.wikimedia.org/wiki/File:Urmia_lake_drought.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Urmia_lake_drought.webm/500px-Urmia_lake_drought.webm.jpg",
+      "author": "Own work using NASA pictures",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "portrait",
+      "width": 720,
+      "height": 1080,
+      "durationSec": 15.07,
+      "year": 1984
+    },
+    {
+      "id": "wikimediacommons:Louche_effect_grapefruit-cello.webm",
+      "provider": "wikimediacommons",
+      "title": "Louche effect grapefruit-cello",
+      "category": "overlay",
+      "url": "https://commons.wikimedia.org/wiki/File:Louche_effect_grapefruit-cello.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Louche_effect_grapefruit-cello.webm/960px-Louche_effect_grapefruit-cello.webm.jpg",
+      "author": "Grendelkhan",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "portrait",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 14.25,
+      "year": 2013
+    },
+    {
+      "id": "wikimediacommons:Vettisfossenvideo.webm",
+      "provider": "wikimediacommons",
+      "title": "Vettisfossenvideo",
+      "category": "nature.water",
+      "url": "https://commons.wikimedia.org/wiki/File:Vettisfossenvideo.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Vettisfossenvideo.webm/960px-Vettisfossenvideo.webm.jpg",
+      "author": "kallerna",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "portrait",
+      "width": 1080,
+      "height": 1920,
+      "durationSec": 17.23,
+      "year": 2017
     }
   ]
 }
