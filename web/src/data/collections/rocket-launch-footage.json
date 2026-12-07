@@ -6,7 +6,7 @@
       "space.launch"
     ]
   },
-  "updatedAt": "2026-11-25T15:04:28.352Z",
+  "updatedAt": "2026-12-07T16:27:51.692Z",
   "clips": [
     {
       "id": "nasa:KSC-20230507-MH-RLS01-TROPICS_Rocket_Launch-Rocket_Lab-WON_3330130",
@@ -95,25 +95,6 @@
         "mp4"
       ],
       "year": 2016
-    },
-    {
-      "id": "internetarchive:DutchCollinsNOAA-NPrimeAtopDeltaIIRocketReadyForLaunchFeb.4",
-      "provider": "internetarchive",
-      "title": "NOAA-N Prime Atop Delta II Rocket Ready For Launch Feb. 4",
-      "category": "space.launch",
-      "url": "https://archive.org/details/DutchCollinsNOAA-NPrimeAtopDeltaIIRocketReadyForLaunchFeb.4",
-      "downloadable": true,
-      "posterUrl": "https://archive.org/services/img/DutchCollinsNOAA-NPrimeAtopDeltaIIRocketReadyForLaunchFeb.4",
-      "author": "Dutch Collins",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "check-terms",
-        "attributionRequired": false,
-        "editorial": true
-      },
-      "free": true
     },
     {
       "id": "nasa:KSC-20220628-VP-MMS01-0001-RocketLab_Capstone_Live_Launch_Coverage_ROCKET_VIEWS_ONLY-3306978",
