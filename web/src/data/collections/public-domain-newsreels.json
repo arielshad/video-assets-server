@@ -6,7 +6,7 @@
       "archive.newsreel"
     ]
   },
-  "updatedAt": "2026-11-29T13:51:39.502Z",
+  "updatedAt": "2026-12-08T16:02:57.237Z",
   "clips": [
     {
       "id": "internetarchive:KnifeThr1950",
@@ -697,28 +697,28 @@
       "year": 2014
     },
     {
-      "id": "internetarchive:KingsMou1950",
+      "id": "internetarchive:UniversalNewsreelVolume36Release9711-28-1963",
       "provider": "internetarchive",
-      "title": "Kings Mountain Airplane Crash",
+      "title": "Universal Newsreel Volume 36, Release 97, 11/28/1963",
       "category": "archive.newsreel",
-      "url": "https://archive.org/details/KingsMou1950",
+      "url": "https://archive.org/details/UniversalNewsreelVolume36Release9711-28-1963",
       "downloadable": true,
       "styles": [
         "black-white"
       ],
-      "posterUrl": "https://archive.org/services/img/KingsMou1950",
-      "author": "Universal-International Newsreel",
+      "posterUrl": "https://archive.org/services/img/UniversalNewsreelVolume36Release9711-28-1963",
+      "author": "Universal",
       "license": {
         "id": "CC-PDM-1.0",
         "name": "Public domain",
         "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
+        "verdict": "check-terms",
         "attributionRequired": false,
         "editorial": true
       },
       "free": true,
-      "durationSec": 33,
-      "year": 1950
+      "durationSec": 539,
+      "year": 1963
     }
   ]
 }
