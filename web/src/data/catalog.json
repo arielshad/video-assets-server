@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-10T20:21:42.078Z",
+  "countedAt": "2026-12-11T21:31:38.277Z",
   "totals": {
     "listings": {
-      "count": 861910,
+      "count": 862339,
       "atLeast": true
     },
     "free": {
-      "count": 861910,
+      "count": 862339,
       "atLeast": true
     },
     "cc0": {
       "count": 0
     },
     "directDownload": {
-      "count": 861910,
+      "count": 862339,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -25,12 +25,12 @@
       "count": 10577
     },
     "space": {
-      "count": 10624
+      "count": 10623
     }
   },
   "byLicense": {
-    "Public domain / CC0": 315465,
-    "CC BY / BY-SA": 107245
+    "Public domain / CC0": 315663,
+    "CC BY / BY-SA": 107265
   },
   "sources": [
     {
@@ -39,20 +39,20 @@
       "homepage": "https://archive.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 422710,
-      "free": 422710,
+      "total": 422928,
+      "free": 422928,
       "byCategory": {
         "archive": 10577
       },
       "byLicense": {
-        "Public domain / CC0": 315465,
-        "CC BY / BY-SA": 107245
+        "Public domain / CC0": 315663,
+        "CC BY / BY-SA": 107265
       },
       "categories": {
         "Prelinger Archives": 10577
       },
       "method": "advancedsearch.php numFound for movies with a CC0, public-domain or CC BY(-SA) licenseurl, TV captures and trailers excluded",
-      "countedAt": "2026-12-10T20:21:42.078Z"
+      "countedAt": "2026-12-11T21:31:38.277Z"
     },
     {
       "id": "wikimediacommons",
@@ -60,15 +60,15 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 420781,
-      "free": 420781,
+      "total": 420991,
+      "free": 420991,
       "byCategory": {},
       "categories": {
-        "Full HD or larger": 165914,
-        "4K or larger": 21870
+        "Full HD or larger": 166048,
+        "4K or larger": 21875
       },
       "method": "MediaWiki search totalhits for filetype:video (and filew/fileh for the size tiers)",
-      "countedAt": "2026-12-10T20:21:42.078Z"
+      "countedAt": "2026-12-11T21:31:38.277Z"
     },
     {
       "id": "nasasvs",
@@ -76,13 +76,13 @@
       "homepage": "https://svs.gsfc.nasa.gov",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 10624,
-      "free": 10624,
+      "total": 10623,
+      "free": 10623,
       "byCategory": {
-        "space": 10624
+        "space": 10623
       },
       "method": "SVS search API count for all pages (some pages hold only images)",
-      "countedAt": "2026-12-10T20:21:42.078Z"
+      "countedAt": "2026-12-11T21:31:38.277Z"
     },
     {
       "id": "nasa",
@@ -90,15 +90,15 @@
       "homepage": "https://images.nasa.gov",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 7795,
+      "total": 7797,
       "atLeast": true,
-      "free": 7795,
+      "free": 7797,
       "byCategory": {},
       "categories": {
-        "launches": 3452
+        "launches": 3454
       },
       "method": "images-api.nasa.gov search total_hits for media_type=video (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-10T20:21:42.078Z"
+      "countedAt": "2026-12-11T21:31:38.277Z"
     }
   ],
   "linked": [
