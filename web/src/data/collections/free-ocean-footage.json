@@ -6,7 +6,7 @@
       "nature.ocean"
     ]
   },
-  "updatedAt": "2026-12-04T05:37:38.887Z",
+  "updatedAt": "2026-12-14T21:47:15.217Z",
   "clips": [
     {
       "id": "nasa:GSFC_20111012_BF_m10849_Bottom_Ocean",
@@ -811,7 +811,7 @@
       "posterUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005690/avw_most_recent_preview.jpg",
       "previewUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005690/avw_2048x1024_2x1_30p.mp4",
       "previewType": "video/mp4",
-      "author": "NASA's Scientific Visualization Studio",
+      "author": "NASA's Scientific Visualization Studio (Kel Elkins)",
       "license": {
         "id": "LicenseRef-NASA-Media",
         "name": "NASA media (public domain in the US)",
