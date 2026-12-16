@@ -705,17 +705,17 @@
   },
   {
     "date": "2026-12-16",
-    "listings": 864041,
-    "free": 864041,
+    "listings": 864276,
+    "free": 864276,
     "byCategory": {
       "archive": 10582,
       "space": 10623
     },
     "sources": {
-      "internetarchive": 424175,
-      "wikimediacommons": 421444,
+      "internetarchive": 424322,
+      "wikimediacommons": 421531,
       "nasasvs": 10623,
-      "nasa": 7799
+      "nasa": 7800
     }
   }
 ]
