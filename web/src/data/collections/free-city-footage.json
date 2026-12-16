@@ -6,7 +6,7 @@
       "city"
     ]
   },
-  "updatedAt": "2026-12-03T04:24:46.015Z",
+  "updatedAt": "2026-12-16T00:48:45.924Z",
   "clips": [
     {
       "id": "internetarchive:CityTheP1939",
@@ -504,29 +504,6 @@
       "height": 1080,
       "durationSec": 5298.46,
       "year": 1930
-    },
-    {
-      "id": "internetarchive:inspector-gadget-go-go-gadget-series",
-      "provider": "internetarchive",
-      "title": "Inspector Gadget: The Complete Seasons 1 & 2 (1983-86)",
-      "category": "city",
-      "url": "https://archive.org/details/inspector-gadget-go-go-gadget-series",
-      "downloadable": true,
-      "styles": [
-        "animation"
-      ],
-      "posterUrl": "https://archive.org/services/img/inspector-gadget-go-go-gadget-series",
-      "author": "DiC Entertainment and Lexington Broadcast Services Company",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "check-terms",
-        "attributionRequired": false,
-        "editorial": true
-      },
-      "free": true,
-      "year": 1983
     }
   ]
 }
