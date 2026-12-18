@@ -6,7 +6,7 @@
       "archive.film"
     ]
   },
-  "updatedAt": "2026-11-25T15:04:11.399Z",
+  "updatedAt": "2026-12-18T10:51:18.858Z",
   "clips": [
     {
       "id": "nasa:GRC-2022-CM-0138",
@@ -629,32 +629,6 @@
       "year": 1963
     },
     {
-      "id": "wikimediacommons:Bean's_War_Movie║Mr._Bean's_Holiday_(segment_of_the_film).webm",
-      "provider": "wikimediacommons",
-      "title": "Bean's War Movie║Mr. Bean's Holiday (segment of the film)",
-      "category": "archive.film",
-      "url": "https://commons.wikimedia.org/wiki/File:Bean%27s_War_Movie%E2%95%91Mr._Bean%27s_Holiday_(segment_of_the_film).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bean%27s_War_Movie%E2%95%91Mr._Bean%27s_Holiday_%28segment_of_the_film%29.webm/960px-Bean%27s_War_Movie%E2%95%91Mr._Bean%27s_Holiday_%28segment_of_the_film%29.webm.jpg",
-      "author": "Tiger Aspect Productions Limited",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1920,
-      "height": 1040,
-      "durationSec": 549.08,
-      "year": 2019
-    },
-    {
       "id": "wikimediacommons:8.15_(1948_film).webm",
       "provider": "wikimediacommons",
       "title": "8.15 (1948 film)",
@@ -731,6 +705,32 @@
       "height": 360,
       "durationSec": 19.15,
       "year": 2012
+    },
+    {
+      "id": "wikimediacommons:Li'l_Abner_(1940_film).webm",
+      "provider": "wikimediacommons",
+      "title": "Li'l Abner (1940 film)",
+      "category": "archive.film",
+      "url": "https://commons.wikimedia.org/wiki/File:Li%27l_Abner_(1940_film).webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Li%27l_Abner_%281940_film%29.webm/250px-Li%27l_Abner_%281940_film%29.webm.jpg",
+      "author": "Albert S. Rogell",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 312,
+      "height": 240,
+      "durationSec": 4268.4,
+      "year": 1940
     }
   ]
 }

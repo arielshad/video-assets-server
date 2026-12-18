@@ -6,7 +6,7 @@
       "city"
     ]
   },
-  "updatedAt": "2026-12-16T00:48:45.924Z",
+  "updatedAt": "2026-12-18T10:50:57.377Z",
   "clips": [
     {
       "id": "internetarchive:CityTheP1939",
@@ -399,58 +399,6 @@
       "year": 2009
     },
     {
-      "id": "wikimediacommons:Women's_March_in_Cities_Across_the_US.webm",
-      "provider": "wikimediacommons",
-      "title": "Women's March in Cities Across the US",
-      "category": "city",
-      "url": "https://commons.wikimedia.org/wiki/File:Women%27s_March_in_Cities_Across_the_US.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Women%27s_March_in_Cities_Across_the_US.webm/960px-Women%27s_March_in_Cities_Across_the_US.webm.jpg",
-      "author": "Voice of America",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1920,
-      "height": 1080,
-      "durationSec": 104.61,
-      "year": 2017
-    },
-    {
-      "id": "wikimediacommons:Why_Many_Cities_Suck_(but_Dutch_Cities_Don't).webm",
-      "provider": "wikimediacommons",
-      "title": "Why Many Cities Suck (but Dutch Cities Don't)",
-      "category": "city",
-      "url": "https://commons.wikimedia.org/wiki/File:Why_Many_Cities_Suck_(but_Dutch_Cities_Don%27t).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Why_Many_Cities_Suck_%28but_Dutch_Cities_Don%27t%29.webm/960px-Why_Many_Cities_Suck_%28but_Dutch_Cities_Don%27t%29.webm.jpg",
-      "author": "Not Just Bikes",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1920,
-      "height": 1080,
-      "durationSec": 214.26,
-      "year": 2019
-    },
-    {
       "id": "wikimediacommons:ESE_view_from_Buffalo_City_Hall_NY_2025-09-08_19-51-27_1.webm",
       "provider": "wikimediacommons",
       "title": "ESE view from Buffalo City Hall NY 2025-09-08 19-51-27 1",
@@ -504,6 +452,81 @@
       "height": 1080,
       "durationSec": 5298.46,
       "year": 1930
+    },
+    {
+      "id": "internetarchive:inspector-gadget-go-go-gadget-series",
+      "provider": "internetarchive",
+      "title": "Inspector Gadget: The Complete Seasons 1 & 2 (1983-86)",
+      "category": "city",
+      "url": "https://archive.org/details/inspector-gadget-go-go-gadget-series",
+      "downloadable": true,
+      "styles": [
+        "animation"
+      ],
+      "posterUrl": "https://archive.org/services/img/inspector-gadget-go-go-gadget-series",
+      "author": "DiC Entertainment and Lexington Broadcast Services Company",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "check-terms",
+        "attributionRequired": false,
+        "editorial": true
+      },
+      "free": true,
+      "year": 1983
+    },
+    {
+      "id": "wikimediacommons:20240629_cedar_wax_gay_city_wm.webm",
+      "provider": "wikimediacommons",
+      "title": "20240629 cedar wax gay city wm",
+      "category": "city",
+      "url": "https://commons.wikimedia.org/wiki/File:20240629_cedar_wax_gay_city_wm.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/20240629_cedar_wax_gay_city_wm.webm/960px-20240629_cedar_wax_gay_city_wm.webm.jpg",
+      "author": "Paul Danese",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 3840,
+      "height": 2160,
+      "durationSec": 94.34,
+      "year": 2024
+    },
+    {
+      "id": "wikimediacommons:While_the_City_Sleeps_(1928)_trailer.webm",
+      "provider": "wikimediacommons",
+      "title": "While the City Sleeps (1928) trailer",
+      "category": "city",
+      "url": "https://commons.wikimedia.org/wiki/File:While_the_City_Sleeps_(1928)_trailer.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/While_the_City_Sleeps_%281928%29_trailer.webm/960px-While_the_City_Sleeps_%281928%29_trailer.webm.jpg",
+      "author": "Unknown author Unknown author , presumed Metro-Goldwyn-Mayer",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1420,
+      "height": 1066,
+      "durationSec": 44.03,
+      "year": 1928
     }
   ]
 }
