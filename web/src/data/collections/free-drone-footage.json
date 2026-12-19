@@ -6,7 +6,7 @@
       "aerial"
     ]
   },
-  "updatedAt": "2026-11-25T15:03:14.137Z",
+  "updatedAt": "2026-12-19T10:22:10.018Z",
   "clips": [
     {
       "id": "nasa:KSC-20211228-MH-MTD01-0001-Launch_Complex_49_Area_DRONE-3294138",
@@ -360,58 +360,6 @@
       "year": 2019
     },
     {
-      "id": "wikimediacommons:Unmanned_Drone_Pilot's_Daily_Routine.webm",
-      "provider": "wikimediacommons",
-      "title": "Unmanned Drone Pilot's Daily Routine",
-      "category": "aerial",
-      "url": "https://commons.wikimedia.org/wiki/File:Unmanned_Drone_Pilot%27s_Daily_Routine.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Unmanned_Drone_Pilot%27s_Daily_Routine.webm/960px-Unmanned_Drone_Pilot%27s_Daily_Routine.webm.jpg",
-      "author": "Molleindustria",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1280,
-      "height": 720,
-      "durationSec": 34.64,
-      "year": 2012
-    },
-    {
-      "id": "wikimediacommons:Photodrones_UAV_drone_Showreel.webm",
-      "provider": "wikimediacommons",
-      "title": "Photodrones UAV drone Showreel",
-      "category": "aerial",
-      "url": "https://commons.wikimedia.org/wiki/File:Photodrones_UAV_drone_Showreel.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Photodrones_UAV_drone_Showreel.webm/960px-Photodrones_UAV_drone_Showreel.webm.jpg",
-      "author": "Phil Conrad",
-      "license": {
-        "id": "CC-BY-3.0",
-        "name": "CC BY 3.0",
-        "url": "https://creativecommons.org/licenses/by/3.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1280,
-      "height": 720,
-      "durationSec": 123.14,
-      "year": 2015
-    },
-    {
       "id": "wikimediacommons:Percepto_Autonomous_Drone_Landing_in_Strong_Winds.webm",
       "provider": "wikimediacommons",
       "title": "Percepto Autonomous Drone Landing in Strong Winds",
@@ -540,32 +488,6 @@
       "height": 464,
       "durationSec": 12.93,
       "year": 2025
-    },
-    {
-      "id": "wikimediacommons:Artemis_II_Live_Launch_Coverage_-_UAS_-_Drone_(KSC-20260401-MH-JMB01-0001-M19183).webm",
-      "provider": "wikimediacommons",
-      "title": "Artemis II Live Launch Coverage - UAS - Drone (KSC-20260401-MH-JMB01-0001-M19183)",
-      "category": "aerial",
-      "url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Live_Launch_Coverage_-_UAS_-_Drone_(KSC-20260401-MH-JMB01-0001-M19183).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Artemis_II_Live_Launch_Coverage_-_UAS_-_Drone_%28KSC-20260401-MH-JMB01-0001-M19183%29.webm/960px-Artemis_II_Live_Launch_Coverage_-_UAS_-_Drone_%28KSC-20260401-MH-JMB01-0001-M19183%29.webm.jpg",
-      "author": "NASA Kennedy Space Center",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 4096,
-      "height": 2160,
-      "durationSec": 41.88,
-      "year": 2026
     },
     {
       "id": "wikimediacommons:Drone_over_Petriolo.webm",
@@ -721,6 +643,84 @@
         "mp4"
       ],
       "year": 2023
+    },
+    {
+      "id": "wikimediacommons:Deutsche_Welle_-_Daily_Drone_-_Rapsfeld.webm",
+      "provider": "wikimediacommons",
+      "title": "Deutsche Welle - Daily Drone - Rapsfeld",
+      "category": "aerial",
+      "url": "https://commons.wikimedia.org/wiki/File:Deutsche_Welle_-_Daily_Drone_-_Rapsfeld.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Deutsche_Welle_-_Daily_Drone_-_Rapsfeld.webm/960px-Deutsche_Welle_-_Daily_Drone_-_Rapsfeld.webm.jpg",
+      "author": "André Götzmann",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 40.36,
+      "year": 2020
+    },
+    {
+      "id": "wikimediacommons:The_Mount_Pinatubo_today!_Drone_footage.webm",
+      "provider": "wikimediacommons",
+      "title": "The Mount Pinatubo today! Drone footage",
+      "category": "aerial",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Mount_Pinatubo_today!_Drone_footage.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_Mount_Pinatubo_today%21_Drone_footage.webm/960px-The_Mount_Pinatubo_today%21_Drone_footage.webm.jpg",
+      "author": "AeroMark",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 3840,
+      "height": 2160,
+      "durationSec": 234.12,
+      "year": 2019
+    },
+    {
+      "id": "wikimediacommons:Drone_video_Nijmegen_bgm_libvpx-vp9_libopus.webm",
+      "provider": "wikimediacommons",
+      "title": "Drone video Nijmegen bgm libvpx-vp9 libopus",
+      "category": "aerial",
+      "url": "https://commons.wikimedia.org/wiki/File:Drone_video_Nijmegen_bgm_libvpx-vp9_libopus.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Drone_video_Nijmegen_bgm_libvpx-vp9_libopus.webm/960px-Drone_video_Nijmegen_bgm_libvpx-vp9_libopus.webm.jpg",
+      "author": "OutofSight",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 302.28,
+      "year": 2017
     }
   ]
 }
