@@ -6,7 +6,7 @@
       "space"
     ]
   },
-  "updatedAt": "2026-11-25T15:03:50.407Z",
+  "updatedAt": "2026-12-20T10:28:43.080Z",
   "clips": [
     {
       "id": "nasa:MSFC_10112024_Trades in Space",
@@ -668,162 +668,6 @@
       "year": 2010
     },
     {
-      "id": "wikimediacommons:JPL-19981024-DS1-0001-AVC2002150_Deep_Space_1_Launches.webm",
-      "provider": "wikimediacommons",
-      "title": "JPL-19981024-DS1-0001-AVC2002150 Deep Space 1 Launches",
-      "category": "space",
-      "url": "https://commons.wikimedia.org/wiki/File:JPL-19981024-DS1-0001-AVC2002150_Deep_Space_1_Launches.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/JPL-19981024-DS1-0001-AVC2002150_Deep_Space_1_Launches.webm/960px-JPL-19981024-DS1-0001-AVC2002150_Deep_Space_1_Launches.webm.jpg",
-      "author": "NASA Jet Propulsion Laboratory",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 960,
-      "height": 720,
-      "durationSec": 111.95,
-      "year": 1998
-    },
-    {
-      "id": "wikimediacommons:JPL-20010922-DS1f-0001-AVC2002150_Comet_Borrelly_Flyby_Deep_Space_1.webm",
-      "provider": "wikimediacommons",
-      "title": "JPL-20010922-DS1f-0001-AVC2002150 Comet Borrelly Flyby Deep Space 1",
-      "category": "space",
-      "url": "https://commons.wikimedia.org/wiki/File:JPL-20010922-DS1f-0001-AVC2002150_Comet_Borrelly_Flyby_Deep_Space_1.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/JPL-20010922-DS1f-0001-AVC2002150_Comet_Borrelly_Flyby_Deep_Space_1.webm/960px-JPL-20010922-DS1f-0001-AVC2002150_Comet_Borrelly_Flyby_Deep_Space_1.webm.jpg",
-      "author": "NASA Jet Propulsion Laboratory",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 960,
-      "height": 720,
-      "durationSec": 44.5,
-      "year": 2001
-    },
-    {
-      "id": "wikimediacommons:Explore_NASA’s_70-Meter_Deep_Space_Communications_Dish_(360°_Video)_(dsn-communicate-3).webm",
-      "provider": "wikimediacommons",
-      "title": "Explore NASA’s 70-Meter Deep Space Communications Dish (360° Video) (dsn-communicate-3)",
-      "category": "space",
-      "url": "https://commons.wikimedia.org/wiki/File:Explore_NASA%E2%80%99s_70-Meter_Deep_Space_Communications_Dish_(360%C2%B0_Video)_(dsn-communicate-3).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Explore_NASA%E2%80%99s_70-Meter_Deep_Space_Communications_Dish_%28360%C2%B0_Video%29_%28dsn-communicate-3%29.webm/960px-Explore_NASA%E2%80%99s_70-Meter_Deep_Space_Communications_Dish_%28360%C2%B0_Video%29_%28dsn-communicate-3%29.webm.jpg",
-      "author": "NASA",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 7200,
-      "height": 3600,
-      "durationSec": 143.79,
-      "year": 2021
-    },
-    {
-      "id": "wikimediacommons:Built_to_Explore_NASA's_Deep-Space_Rocket,_the_Space_Launch_System_(740786151978).webm",
-      "provider": "wikimediacommons",
-      "title": "Built to Explore NASA's Deep-Space Rocket, the Space Launch System (740786151978)",
-      "category": "space.launch",
-      "url": "https://commons.wikimedia.org/wiki/File:Built_to_Explore_NASA%27s_Deep-Space_Rocket,_the_Space_Launch_System_(740786151978).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Built_to_Explore_NASA%27s_Deep-Space_Rocket%2C_the_Space_Launch_System_%28740786151978%29.webm/960px-Built_to_Explore_NASA%27s_Deep-Space_Rocket%2C_the_Space_Launch_System_%28740786151978%29.webm.jpg",
-      "author": "Uploaded by Patricia Moore",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1920,
-      "height": 1080,
-      "durationSec": 37.51,
-      "year": 2020
-    },
-    {
-      "id": "wikimediacommons:NASA’s_Laser_Communications_Experiment_Streamed_From_Deep_Space_(SVS31275_-_NASAs_Laser_Comms_Experiment).webm",
-      "provider": "wikimediacommons",
-      "title": "NASA’s Laser Communications Experiment Streamed From Deep Space (SVS31275 - NASAs Laser Comms Experiment)",
-      "category": "space",
-      "url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Laser_Communications_Experiment_Streamed_From_Deep_Space_(SVS31275_-_NASAs_Laser_Comms_Experiment).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/NASA%E2%80%99s_Laser_Communications_Experiment_Streamed_From_Deep_Space_%28SVS31275_-_NASAs_Laser_Comms_Experiment%29.webm/960px-NASA%E2%80%99s_Laser_Communications_Experiment_Streamed_From_Deep_Space_%28SVS31275_-_NASAs_Laser_Comms_Experiment%29.webm.jpg",
-      "author": "NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1920,
-      "height": 1080,
-      "durationSec": 15,
-      "year": 2024
-    },
-    {
-      "id": "wikimediacommons:NASA’s_Laser_Communications_Experiment_Streamed_From_Deep_Space_(SVS31275_-_NASAs_Laser_Comms_Experiment_info).webm",
-      "provider": "wikimediacommons",
-      "title": "NASA’s Laser Communications Experiment Streamed From Deep Space (SVS31275 - NASAs Laser Comms Experiment info)",
-      "category": "space",
-      "url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Laser_Communications_Experiment_Streamed_From_Deep_Space_(SVS31275_-_NASAs_Laser_Comms_Experiment_info).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/NASA%E2%80%99s_Laser_Communications_Experiment_Streamed_From_Deep_Space_%28SVS31275_-_NASAs_Laser_Comms_Experiment_info%29.webm/960px-NASA%E2%80%99s_Laser_Communications_Experiment_Streamed_From_Deep_Space_%28SVS31275_-_NASAs_Laser_Comms_Experiment_info%29.webm.jpg",
-      "author": "NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1920,
-      "height": 1080,
-      "durationSec": 47,
-      "year": 2024
-    },
-    {
       "id": "nasasvs:15121",
       "provider": "nasasvs",
       "title": "Hubble and Roman: A Partnership 36 Years in the Making",
@@ -849,6 +693,168 @@
       "width": 3840,
       "height": 2160,
       "year": 2026
+    },
+    {
+      "id": "wikimediacommons:Mars_space_station_animation.webm",
+      "provider": "wikimediacommons",
+      "title": "Mars space station animation",
+      "category": "space.planets",
+      "url": "https://commons.wikimedia.org/wiki/File:Mars_space_station_animation.webm",
+      "downloadable": true,
+      "styles": [
+        "animation"
+      ],
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mars_space_station_animation.webm/960px-Mars_space_station_animation.webm.jpg",
+      "author": "Wikideas1",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "square",
+      "width": 2000,
+      "height": 2000,
+      "durationSec": 25,
+      "year": 2026
+    },
+    {
+      "id": "wikimediacommons:Space_Station_Live-_Nutrition_in_Space.webm",
+      "provider": "wikimediacommons",
+      "title": "Space Station Live- Nutrition in Space",
+      "category": "space.earth",
+      "url": "https://commons.wikimedia.org/wiki/File:Space_Station_Live-_Nutrition_in_Space.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Space_Station_Live-_Nutrition_in_Space.webm/500px-Space_Station_Live-_Nutrition_in_Space.webm.jpg",
+      "author": "NASA",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "durationSec": 260.77,
+      "year": 2015
+    },
+    {
+      "id": "wikimediacommons:Space_Food_Systems.webm",
+      "provider": "wikimediacommons",
+      "title": "Space Food Systems",
+      "category": "space",
+      "url": "https://commons.wikimedia.org/wiki/File:Space_Food_Systems.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Space_Food_Systems.webm/500px-Space_Food_Systems.webm.jpg",
+      "author": "NASA",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 640,
+      "height": 360,
+      "durationSec": 186.67,
+      "year": 2018
+    },
+    {
+      "id": "wikimediacommons:Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm",
+      "provider": "wikimediacommons",
+      "title": "Galaxy Collision Animation- James Webb Space Telescope Science",
+      "category": "space",
+      "url": "https://commons.wikimedia.org/wiki/File:Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm",
+      "downloadable": true,
+      "styles": [
+        "animation"
+      ],
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm/960px-Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm.jpg",
+      "author": "James Webb Space Telescope (JWST)",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 101.13,
+      "year": 2010
+    },
+    {
+      "id": "wikimediacommons:James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm",
+      "provider": "wikimediacommons",
+      "title": "James-Webb-Space-Telescope-Deployment-Sequence- Nominal",
+      "category": "space",
+      "url": "https://commons.wikimedia.org/wiki/File:James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm/960px-James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm.jpg",
+      "author": "NASA; Adriana Manrique Gutierrez (Visualizations), Michael McClare (Production)",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 3840,
+      "height": 2160,
+      "durationSec": 106.99,
+      "year": 2021
+    },
+    {
+      "id": "wikimediacommons:NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_(iss073m262051058).webm",
+      "provider": "wikimediacommons",
+      "title": "NASA Astronaut Discusses Life In Space With International Space University Space Studies Program (iss073m262051058)",
+      "category": "space.earth",
+      "url": "https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_(iss073m262051058).webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm/960px-NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm.jpg",
+      "author": "NASA Johnson Space Center",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 1265.54,
+      "year": 2025
     }
   ]
 }

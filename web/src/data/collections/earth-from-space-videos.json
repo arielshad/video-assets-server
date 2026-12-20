@@ -6,7 +6,7 @@
       "space.earth"
     ]
   },
-  "updatedAt": "2026-11-25T15:02:55.357Z",
+  "updatedAt": "2026-12-20T10:28:27.594Z",
   "clips": [
     {
       "id": "nasa:GSFC_20140421_EarthOrbit_m11525",
@@ -78,32 +78,6 @@
       },
       "free": true,
       "durationSec": 86.3
-    },
-    {
-      "id": "wikimediacommons:View_of_Planet_Earth_(4K).webm",
-      "provider": "wikimediacommons",
-      "title": "View of Planet Earth (4K)",
-      "category": "space.earth",
-      "url": "https://commons.wikimedia.org/wiki/File:View_of_Planet_Earth_(4K).webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/View_of_Planet_Earth_%284K%29.webm/960px-View_of_Planet_Earth_%284K%29.webm.jpg",
-      "author": "NASA Johnson",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 3840,
-      "height": 2160,
-      "durationSec": 97.26,
-      "year": 2016
     },
     {
       "id": "nasa:Seeing Earth as Only NASA Can",
@@ -418,32 +392,6 @@
       "year": 2019
     },
     {
-      "id": "wikimediacommons:Planet_Earth_by_Muqeem_Khan.webm",
-      "provider": "wikimediacommons",
-      "title": "Planet Earth by Muqeem Khan",
-      "category": "space.earth",
-      "url": "https://commons.wikimedia.org/wiki/File:Planet_Earth_by_Muqeem_Khan.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Planet_Earth_by_Muqeem_Khan.webm/250px-Planet_Earth_by_Muqeem_Khan.webm.jpg",
-      "author": "Muqeemkhan",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 320,
-      "height": 240,
-      "durationSec": 167.77,
-      "year": 2004
-    },
-    {
       "id": "internetarchive:hopeconf2020",
       "provider": "internetarchive",
       "title": "HOPE 2020",
@@ -486,32 +434,6 @@
       "formats": [
         "mp4"
       ],
-      "year": 2017
-    },
-    {
-      "id": "wikimediacommons:Space_to_Ground-_Who_Doesn't_Enjoy_a_Good_View_of_Planet_Earth--_02-10-2017.webm",
-      "provider": "wikimediacommons",
-      "title": "Space to Ground- Who Doesn't Enjoy a Good View of Planet Earth-- 02-10-2017",
-      "category": "space.earth",
-      "url": "https://commons.wikimedia.org/wiki/File:Space_to_Ground-_Who_Doesn%27t_Enjoy_a_Good_View_of_Planet_Earth--_02-10-2017.webm",
-      "downloadable": true,
-      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Space_to_Ground-_Who_Doesn%27t_Enjoy_a_Good_View_of_Planet_Earth--_02-10-2017.webm/960px-Space_to_Ground-_Who_Doesn%27t_Enjoy_a_Good_View_of_Planet_Earth--_02-10-2017.webm.jpg",
-      "author": "NASA Johnson",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "webm"
-      ],
-      "orientation": "landscape",
-      "width": 1280,
-      "height": 720,
-      "durationSec": 159,
       "year": 2017
     },
     {
@@ -883,6 +805,87 @@
         "mp4"
       ],
       "year": 2019
+    },
+    {
+      "id": "wikimediacommons:Earth_rotation_during_Galileo_flyby_(PIA00114)_(color-adjusted).webm",
+      "provider": "wikimediacommons",
+      "title": "Earth rotation during Galileo flyby (PIA00114) (color-adjusted)",
+      "category": "space.earth",
+      "url": "https://commons.wikimedia.org/wiki/File:Earth_rotation_during_Galileo_flyby_(PIA00114)_(color-adjusted).webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Earth_rotation_during_Galileo_flyby_%28PIA00114%29_%28color-adjusted%29.webm/330px-Earth_rotation_during_Galileo_flyby_%28PIA00114%29_%28color-adjusted%29.webm.jpg",
+      "author": "NASA/JPL",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 480,
+      "height": 360,
+      "durationSec": 22.99,
+      "year": 1990
+    },
+    {
+      "id": "wikimediacommons:Earth_360_animation.webm",
+      "provider": "wikimediacommons",
+      "title": "Earth 360 animation",
+      "category": "space.earth",
+      "url": "https://commons.wikimedia.org/wiki/File:Earth_360_animation.webm",
+      "downloadable": true,
+      "styles": [
+        "animation"
+      ],
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Earth_360_animation.webm/960px-Earth_360_animation.webm.jpg",
+      "author": "Wikideas1",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "square",
+      "width": 2000,
+      "height": 2000,
+      "durationSec": 25.03,
+      "year": 2025
+    },
+    {
+      "id": "wikimediacommons:The_Seasons_of_the_Earth_Across_the_Year_(CIRA_2025-09-22_-_earth).webm",
+      "provider": "wikimediacommons",
+      "title": "The Seasons of the Earth Across the Year (CIRA 2025-09-22 - earth)",
+      "category": "space.earth",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Seasons_of_the_Earth_Across_the_Year_(CIRA_2025-09-22_-_earth).webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/The_Seasons_of_the_Earth_Across_the_Year_%28CIRA_2025-09-22_-_earth%29.webm/960px-The_Seasons_of_the_Earth_Across_the_Year_%28CIRA_2025-09-22_-_earth%29.webm.jpg",
+      "author": "GOES imagery: CSU/CIRA & NOAA",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 5.76,
+      "year": 2025
     }
   ]
 }
