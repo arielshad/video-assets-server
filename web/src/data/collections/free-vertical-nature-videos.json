@@ -9,7 +9,7 @@
       "portrait"
     ]
   },
-  "updatedAt": "2026-12-17T11:18:09.973Z",
+  "updatedAt": "2026-12-21T12:27:09.223Z",
   "clips": [
     {
       "id": "nasa:iss070m260171738_Expedition_70_Astronaut_Mogensen_Talks_with_WILD_Nature_Foundation_240117",
@@ -547,26 +547,6 @@
       "year": 2018
     },
     {
-      "id": "internetarchive:M00GNU",
-      "provider": "internetarchive",
-      "title": "MooGNU",
-      "category": "nature.sky",
-      "url": "https://archive.org/details/M00GNU",
-      "downloadable": true,
-      "posterUrl": "https://archive.org/services/img/M00GNU",
-      "author": "/g/",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true,
-        "editorial": true
-      },
-      "free": true,
-      "durationSec": 16
-    },
-    {
       "id": "nasa:GSFC_20141113_Volcanoes_m10183_Particles_Aerosols",
       "provider": "nasa",
       "title": "How Do Active Volcanoes Change Clouds: Cloud Particles with Aerosols",
@@ -737,6 +717,26 @@
       "width": 1080,
       "height": 1920,
       "year": 2025
+    },
+    {
+      "id": "internetarchive:private_life_plants",
+      "provider": "internetarchive",
+      "title": "The Private Life of Plants ★ BBC Nature series - with MKV Files",
+      "category": "nature.forest",
+      "url": "https://archive.org/details/private_life_plants",
+      "downloadable": true,
+      "posterUrl": "https://archive.org/services/img/private_life_plants",
+      "author": "BBC",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "check-terms",
+        "attributionRequired": false,
+        "editorial": true
+      },
+      "free": true,
+      "year": 1995
     }
   ]
 }
