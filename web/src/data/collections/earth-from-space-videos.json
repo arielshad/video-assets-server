@@ -6,7 +6,7 @@
       "space.earth"
     ]
   },
-  "updatedAt": "2026-12-20T10:28:27.594Z",
+  "updatedAt": "2026-12-23T11:53:09.017Z",
   "clips": [
     {
       "id": "nasa:GSFC_20140421_EarthOrbit_m11525",
@@ -729,29 +729,6 @@
         "mp4"
       ],
       "year": 2017
-    },
-    {
-      "id": "internetarchive:TheBrainEaters",
-      "provider": "internetarchive",
-      "title": "The Brain Eaters",
-      "category": "space.earth",
-      "url": "https://archive.org/details/TheBrainEaters",
-      "downloadable": true,
-      "styles": [
-        "black-white"
-      ],
-      "posterUrl": "https://archive.org/services/img/TheBrainEaters",
-      "author": "Ed Nelson (as Edwin Nelson) & Roger Corman (uncredited)",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "check-terms",
-        "attributionRequired": false,
-        "editorial": true
-      },
-      "free": true,
-      "durationSec": 3641
     },
     {
       "id": "wikimediacommons:Earth_Animation.ogv",
