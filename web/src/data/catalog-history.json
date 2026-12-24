@@ -822,5 +822,20 @@
       "nasasvs": 10623,
       "nasa": 7809
     }
+  },
+  {
+    "date": "2026-12-24",
+    "listings": 867337,
+    "free": 867337,
+    "byCategory": {
+      "archive": 10605,
+      "space": 10623
+    },
+    "sources": {
+      "internetarchive": 426111,
+      "wikimediacommons": 422793,
+      "nasasvs": 10623,
+      "nasa": 7810
+    }
   }
 ]
