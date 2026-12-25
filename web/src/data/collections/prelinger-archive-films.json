@@ -6,7 +6,7 @@
       "archive.film"
     ]
   },
-  "updatedAt": "2026-12-18T10:51:18.858Z",
+  "updatedAt": "2026-12-25T11:51:12.700Z",
   "clips": [
     {
       "id": "nasa:GRC-2022-CM-0138",
@@ -259,30 +259,6 @@
       "free": true,
       "durationSec": 5079,
       "year": 1930
-    },
-    {
-      "id": "internetarchive:DontBeaS1947",
-      "provider": "internetarchive",
-      "title": "Don't Be a Sucker",
-      "category": "archive.film",
-      "url": "https://archive.org/details/DontBeaS1947",
-      "downloadable": true,
-      "styles": [
-        "black-white"
-      ],
-      "posterUrl": "https://archive.org/services/img/DontBeaS1947",
-      "author": "U.S. War Department",
-      "license": {
-        "id": "CC-PDM-1.0",
-        "name": "Public domain",
-        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false,
-        "editorial": true
-      },
-      "free": true,
-      "durationSec": 1041,
-      "year": 1947
     },
     {
       "id": "internetarchive:dressed_to_kill",
@@ -731,6 +707,30 @@
       "height": 240,
       "durationSec": 4268.4,
       "year": 1940
+    },
+    {
+      "id": "internetarchive:superman_1941",
+      "provider": "internetarchive",
+      "title": "Superman",
+      "category": "archive.film",
+      "url": "https://archive.org/details/superman_1941",
+      "downloadable": true,
+      "styles": [
+        "animation"
+      ],
+      "posterUrl": "https://archive.org/services/img/superman_1941",
+      "author": "Max Fleischer",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "check-terms",
+        "attributionRequired": false,
+        "editorial": true
+      },
+      "free": true,
+      "durationSec": 620,
+      "year": 1941
     }
   ]
 }
