@@ -6,7 +6,7 @@
       "space.earth"
     ]
   },
-  "updatedAt": "2026-12-23T11:53:09.017Z",
+  "updatedAt": "2026-12-30T12:21:15.280Z",
   "clips": [
     {
       "id": "nasa:GSFC_20140421_EarthOrbit_m11525",
@@ -863,6 +863,32 @@
       "height": 1080,
       "durationSec": 5.76,
       "year": 2025
+    },
+    {
+      "id": "wikimediacommons:Earth_hour.webm",
+      "provider": "wikimediacommons",
+      "title": "Earth hour",
+      "category": "space.earth",
+      "url": "https://commons.wikimedia.org/wiki/File:Earth_hour.webm",
+      "downloadable": true,
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Earth_hour.webm/960px-Earth_hour.webm.jpg",
+      "author": "mcclaud",
+      "license": {
+        "id": "CC-BY-3.0",
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "webm"
+      ],
+      "orientation": "landscape",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 205.77,
+      "year": 2014
     }
   ]
 }
