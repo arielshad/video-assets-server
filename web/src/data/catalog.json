@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-30T12:21:11.418Z",
+  "countedAt": "2026-12-31T12:45:43.739Z",
   "totals": {
     "listings": {
-      "count": 871097,
+      "count": 871359,
       "atLeast": true
     },
     "free": {
-      "count": 871097,
+      "count": 871359,
       "atLeast": true
     },
     "cc0": {
       "count": 0
     },
     "directDownload": {
-      "count": 871097,
+      "count": 871359,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -29,8 +29,8 @@
     }
   },
   "byLicense": {
-    "Public domain / CC0": 319969,
-    "CC BY / BY-SA": 107614
+    "Public domain / CC0": 320202,
+    "CC BY / BY-SA": 107639
   },
   "sources": [
     {
@@ -39,20 +39,20 @@
       "homepage": "https://archive.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 427583,
-      "free": 427583,
+      "total": 427841,
+      "free": 427841,
       "byCategory": {
         "archive": 10605
       },
       "byLicense": {
-        "Public domain / CC0": 319969,
-        "CC BY / BY-SA": 107614
+        "Public domain / CC0": 320202,
+        "CC BY / BY-SA": 107639
       },
       "categories": {
         "Prelinger Archives": 10605
       },
       "method": "advancedsearch.php numFound for movies with a CC0, public-domain or CC BY(-SA) licenseurl, TV captures and trailers excluded",
-      "countedAt": "2026-12-30T12:21:11.418Z"
+      "countedAt": "2026-12-31T12:45:43.739Z"
     },
     {
       "id": "wikimediacommons",
@@ -68,7 +68,11 @@
         "4K or larger": 22121
       },
       "method": "MediaWiki search totalhits for filetype:video (and filew/fileh for the size tiers)",
-      "countedAt": "2026-12-30T12:21:11.418Z"
+      "countedAt": "2026-12-30T12:21:11.418Z",
+      "stale": {
+        "since": "2026-12-30T12:21:11.418Z",
+        "error": "Commons API: Search is currently too busy. Please try again later."
+      }
     },
     {
       "id": "nasasvs",
@@ -94,15 +98,15 @@
       "homepage": "https://images.nasa.gov",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 7816,
+      "total": 7820,
       "atLeast": true,
-      "free": 7816,
+      "free": 7820,
       "byCategory": {},
       "categories": {
-        "launches": 3464
+        "launches": 3466
       },
       "method": "images-api.nasa.gov search total_hits for media_type=video (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-30T12:21:11.418Z"
+      "countedAt": "2026-12-31T12:45:43.739Z"
     }
   ],
   "linked": [
