@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-31T12:45:43.739Z",
+  "countedAt": "2027-01-01T13:15:39.241Z",
   "totals": {
     "listings": {
-      "count": 871359,
+      "count": 872105,
       "atLeast": true
     },
     "free": {
-      "count": 871359,
+      "count": 872105,
       "atLeast": true
     },
     "cc0": {
       "count": 0
     },
     "directDownload": {
-      "count": 871359,
+      "count": 872105,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -29,8 +29,8 @@
     }
   },
   "byLicense": {
-    "Public domain / CC0": 320202,
-    "CC BY / BY-SA": 107639
+    "Public domain / CC0": 320482,
+    "CC BY / BY-SA": 107677
   },
   "sources": [
     {
@@ -39,20 +39,20 @@
       "homepage": "https://archive.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 427841,
-      "free": 427841,
+      "total": 428159,
+      "free": 428159,
       "byCategory": {
         "archive": 10605
       },
       "byLicense": {
-        "Public domain / CC0": 320202,
-        "CC BY / BY-SA": 107639
+        "Public domain / CC0": 320482,
+        "CC BY / BY-SA": 107677
       },
       "categories": {
         "Prelinger Archives": 10605
       },
       "method": "advancedsearch.php numFound for movies with a CC0, public-domain or CC BY(-SA) licenseurl, TV captures and trailers excluded",
-      "countedAt": "2026-12-31T12:45:43.739Z"
+      "countedAt": "2027-01-01T13:15:39.241Z"
     },
     {
       "id": "wikimediacommons",
@@ -60,19 +60,15 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 425075,
-      "free": 425075,
+      "total": 425500,
+      "free": 425500,
       "byCategory": {},
       "categories": {
-        "Full HD or larger": 167957,
-        "4K or larger": 22121
+        "Full HD or larger": 168226,
+        "4K or larger": 22142
       },
       "method": "MediaWiki search totalhits for filetype:video (and filew/fileh for the size tiers)",
-      "countedAt": "2026-12-30T12:21:11.418Z",
-      "stale": {
-        "since": "2026-12-30T12:21:11.418Z",
-        "error": "Commons API: Search is currently too busy. Please try again later."
-      }
+      "countedAt": "2027-01-01T13:15:39.241Z"
     },
     {
       "id": "nasasvs",
@@ -98,15 +94,15 @@
       "homepage": "https://images.nasa.gov",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 7820,
+      "total": 7823,
       "atLeast": true,
-      "free": 7820,
+      "free": 7823,
       "byCategory": {},
       "categories": {
-        "launches": 3466
+        "launches": 3467
       },
       "method": "images-api.nasa.gov search total_hits for media_type=video (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-31T12:45:43.739Z"
+      "countedAt": "2027-01-01T13:15:39.241Z"
     }
   ],
   "linked": [
